@@ -2,6 +2,14 @@ If you haven't already, [download](https://rome.ro/news/2016/2/14/quake-map-sour
 
 In TrenchBroom, open `E1M1.MAP` from the download. 
 
+
+When running TrenchBroom for the first time, it isn't going to know where all your Quake stuff is. TrenchBroom supports lots of different games, so it needs to know where your Quake stuff in order to speak the Quake lingo and place Quake-specific things in the map like weapons, powerups, monsters, etc.
+
+![image](https://github.com/ranguli/quake-jam-2024/assets/5544782/a2ac11f8-f353-42dc-bbc7-58ed769e108c)
+
+Select "Open preferences..."
+
+
 **Ensure you select Quake for the game, and "Standard" for the Map Format!**
 
 
