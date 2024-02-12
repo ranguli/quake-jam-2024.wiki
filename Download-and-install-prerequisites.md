@@ -5,14 +5,20 @@
 - `sudo apt install quakespasm`
 - https://github.com/andrei-drexler/ironwail
 
+**Note for macOS: You may want to use [vkQuake](http://www.macsourceports.com/game/quake).**
+
 
 ## Install Trenchbroom
 - Cop from the [releases](https://github.com/TrenchBroom/TrenchBroom/releases) page on GitHub or the [Flatpak](https://flathub.org/apps/com.kristianduske.TrenchBroom). **Note: sometimes Flatpaks will fuck you over with paths and filesystem access so maybe don't use the Flatpak unless you have to.**
+
+**Note for macOS: TrenchBroom has a macOS build, it should work on an M1, but please report your experiences.**
 
 ## Install map compilation tools
 
 - Think of Trenchbroom like your code editor and ericw-tools as your compiler.
 - Clone [ericw-tools](https://github.com/ericwa/ericw-tools)
+
+**Note for macOS: These also have a macOS build but again, please share your experience.**
 
 ## Obtain Quake game files
 
