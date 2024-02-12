@@ -9,7 +9,7 @@ The default settings for this task should be adequate. This basically just gets 
 The first compilation step is to run the BSP tool.
 
 - Select the path to your `qbsp` binary downloaded from the ericw-tools repository. 
-- Enter ${WORK_DIR_PATH}/${MAP_BASE_NAME}-compile.map ${WORK_DIR_PATH}/${MAP_BASE_NAME}.bsp
+- Enter `${WORK_DIR_PATH}/${MAP_BASE_NAME}-compile.map ${WORK_DIR_PATH}/${MAP_BASE_NAME}.bsp`
 - Check "Stop on nonzero error code"
 
 ## Create a Run Tool task for `vis`
