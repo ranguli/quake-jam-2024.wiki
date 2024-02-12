@@ -7,7 +7,7 @@
 
 
 ## Install Trenchbroom
-- Cop from the [releases](https://github.com/TrenchBroom/TrenchBroom/releases) page on GitHub or the [Flatpak](https://flathub.org/apps/com.kristianduske.TrenchBroom).
+- Cop from the [releases](https://github.com/TrenchBroom/TrenchBroom/releases) page on GitHub or the [Flatpak](https://flathub.org/apps/com.kristianduske.TrenchBroom). **Note: sometimes Flatpaks will fuck you over with paths and filesystem access so maybe don't use the Flatpak unless you have to.**
 
 ## Install map compilation tools
 
