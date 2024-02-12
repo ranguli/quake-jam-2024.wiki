@@ -1,8 +1,7 @@
-# Compiling a map from TrenchBroom
-
 In order to compile a map from directly within TrenchBroom, select "Run > Compile" from the menubar.
 
-### Create an Export Map task
+## Create an Export Map task
+
 The default settings for this task should be adequate. This basically just gets your map file out of TrenchBroom and available to the compiler toolchain.
 
 ## Create a Run Tool task for `qbsp`
