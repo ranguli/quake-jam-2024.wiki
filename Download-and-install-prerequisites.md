@@ -16,7 +16,7 @@
 ## Install map compilation tools
 
 - Think of Trenchbroom like your code editor and ericw-tools as your compiler.
-- Clone [ericw-tools](https://github.com/ericwa/ericw-tools)
+- Download a release of [ericw-tools](https://github.com/ericwa/ericw-tools) from the releases page for your platform. You can save them anywhere you want, you'll just need to tell TrenchBroom where they are later.
 
 **Note for macOS: These also have a macOS build but again, please share your experience.**
 
