@@ -37,3 +37,7 @@ This step just copies your compiled `.bsp` to the directory that Quake expects m
 
 
 ![image](https://github.com/ranguli/quake-jam-2024/assets/5544782/21f7de39-2fc2-41a6-846b-3ec8a5168d29)
+
+## Compile the map
+
+You should now be able to hit "Compile" to build the map. Check the error log for any errors. If all went well, hit "Launuch" and select your engine profile. Quake should launch with your map playing.
